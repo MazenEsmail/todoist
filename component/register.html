@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="backGround">
+      <div class="Register">
+        <div>
+          <img src="../IMG/Register.svg" alt="register image" />
+        </div>
+        <div class="registerForm">
+          <h1>Sign Up</h1>
+          <form action="dashBoard.html" method="get">
+            <div class="Input">
+              <i class="fa-regular fa-user"></i>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter Your Name"
+                required
+              />
+            </div>
+            <div class="Input">
+              <i class="fa fa-user"></i>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter Username"
+                required
+              />
+            </div>
+            <div class="Input">
+              <i class="fa-solid fa-envelope"></i>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter Your Email"
+                required
+              />
+            </div>
+
+            <div class="Input">
+              <i class="fa fa-lock"></i>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter Password"
+                required
+              />
+            </div>
+            <br />
+            <div class="agreeAll">
+              <input type="checkbox" id="agreeAll" name="agreeAll" required/>
+              <label for="agreeAll">I agree to all terms</label>
+            </div>
+            <br />
+            <button type="submit">Register</button>
+            <br />
+            <p>
+              Already have an account?
+              <a href="login.html">Sign In</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="../main.js"></script>
+  </body>
+</html>

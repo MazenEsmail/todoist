@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="backGround">
+      <div class="Login">
+        <div class="loginForm">
+          <h1>Sign In</h1>
+          <form action="dashBoard.html" method="get">
+            <div class="Input">
+              <i class="fa fa-user"></i>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter Username"
+                required
+              />
+            </div>
+            <br />
+            <div class="Input">
+              <i class="fa fa-lock"></i>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter Password"
+                required
+              />
+            </div>
+            <br />
+            <div class="rememberMe">
+              <input type="checkbox" id="rememberMe" name="rememberMe" />
+              <label for="rememberMe">Remember Me</label>
+            </div>
+            <br />
+            <button type="submit">Login</button>
+            <br />
+            <div class="loginWith">
+              <h3>Or login with</h3>
+              <div class="socialIcons">
+                <a href="#"><img src="../IMG/Google.svg" alt="google icon"></a>
+                <a href="#"><img src="../IMG/Facebook.svg" alt="Facebook icon"></a>
+                <a href="#"><img src="../IMG/X.svg" alt="X icon"></a>
+              </div>
+            </div>
+            <br />
+            <p>
+              Don't have an account?
+              <a href="register.html">Create One</a>
+          </form>
+        </div>
+        <div>
+          <img src="../IMG/Login.svg" alt="login image" />
+        </div>
+      </div>
+    </div>
+    <script src="../main.js"></script>
+  </body>
+</html>
